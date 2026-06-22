@@ -1,0 +1,10 @@
+pip~=22.3.1
+wheel~=0.38.4
+setuptools~=65.5.1
+xlrd==1.1.0
+gensim==4.3.1
+seaborn==0.8
+nltk==3.8.1
+fastapi==0.100.1
+uvicorn==0.20.0
+pydantic==2.3.0
